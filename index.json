@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "name": "MusicClub 酷狗音乐 插件源",
+  "description": "酷狗音乐 签名插件包发布索引",
+  "updated_at": "2026-12-12T10:04:44Z",
+  "items": [
+    {
+      "provider_id": "kugou",
+      "display_name": "酷狗音乐",
+      "version": "1.0.0",
+      "publisher_id": "musicclub-validation",
+      "filename": "kugou-music-1.0.0.zip",
+      "url": "https://github.com/aliviplee/music-club-kugou-music/releases/download/v1.0.0/kugou-music-1.0.0.zip",
+      "sha256": "9f7ea73866fa58c77fa428e4b23386c5b9cd01063f64b7ca8b05145f279026bc"
+    }
+  ]
+}
